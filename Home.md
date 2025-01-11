@@ -2,10 +2,6 @@ Welcome to my first surviv.io weapon concept!
 
 RD-112:
 
-![https://images.app.goo.gl/ZoTSpYyED4jmge2Y8]
-
-![https://drive.google.com/file/d/14imtCWvn7IdPu5057N1arYbHMbtogMxb/view?usp=drivesdk]
-
 Ammo: 5.56m,
 Magazine: 35,
 FireMode: Semi-Auto,
