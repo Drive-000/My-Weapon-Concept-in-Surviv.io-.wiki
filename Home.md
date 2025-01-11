@@ -1,8 +1,10 @@
-![](https://youtu.be/zDaY_btta0Y?si=0h5PmvHVzV2s6eT8)Welcome to my first surviv.io weapon concept!
+Welcome to my first surviv.io weapon concept!
 
 RD-112:
 
 ![](https://drive.google.com/file/d/14imtCWvn7IdPu5057N1arYbHMbtogMxb/view?usp=drivesdk)
+
+![](https://images.app.goo.gl/ZoTSpYyED4jmge2Y8)
 
 Ammo: 5.56m,
 Magazine: 35,
