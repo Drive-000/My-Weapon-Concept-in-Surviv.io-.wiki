@@ -21,5 +21,5 @@ And Meteor Crate.
 (Only in these specific places because after the fall of the Soviet Union, RD-112 it stopped being produced)
 
 Special Ability:
-Rd-112 has the ability to not slow down, like any other weapon, which helps you escape from a shootout, and has a quick reload system so you can attack the enemy faster and not hit you.
+Rd-112 has the ability to not slow down, like any other weapon, which helps you escape from a shootout, and has a quick reload system so you can attack the enemy faster and not hit you. And it can be called rebeldust-112 or rod-112
 
